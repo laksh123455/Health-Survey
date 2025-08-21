@@ -1,0 +1,46 @@
+/* Tag selector - styling body and paragraph */
+body {
+    background-color: #f5f5f5;
+    font-family: Arial, sans-serif;
+}
+
+/* Tag selector for headings */
+h1 {
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* Class selector for intro text */
+.intro-text {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* ID selector for main title */
+#main-title {
+    font-size: 2.2rem;
+    text-shadow: 1px 1px 2px #00000055;
+}
+
+/* ID selector for survey form */
+#survey-form {
+    max-width: 600px;
+    margin: auto;
+}
+
+/* Class selector for form labels */
+.form-label {
+    font-weight: 600;
+}
+
+/* ID selector for submit button */
+#submit-btn {
+    width: 100%;
+    font-size: 1.1rem;
+}
+
+/* Hover effect for submit button */
+#submit-btn:hover {
+    background-color: #218838;
+}
